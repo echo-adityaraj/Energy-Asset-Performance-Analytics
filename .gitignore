@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+__MACOSX/
+*~
+.vscode/
+.streamlit/secrets.toml
+Folds5x2_pp.ods
+results/predictions.csv
+results/shap_values.csv
+results/correlations.csv

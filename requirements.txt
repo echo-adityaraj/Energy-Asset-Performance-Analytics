@@ -1,0 +1,12 @@
+# Tested with Python 3.13.3. Install libomp separately on macOS.
+# Jinja2 supports pandas Styler tables.
+Jinja2==3.1.6
+matplotlib==3.11.0
+numpy==2.4.6
+openpyxl==3.1.5
+pandas==2.3.3
+plotly==6.5.0
+scikit-learn==1.7.2
+shap==0.52.0
+streamlit==1.50.0
+xgboost==3.1.2
