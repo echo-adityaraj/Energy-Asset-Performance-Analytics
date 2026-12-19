@@ -71,4 +71,10 @@ The performance tab starts with an illustrative 5 MW absolute error threshold. C
 
 ## Dataset credit
 
-UCI Combined Cycle Power Plant. Pınar Tüfekci (2014), [Prediction of full load electrical power output of a base load operated combined cycle power plant using machine learning methods](https://doi.org/10.1016/j.ijepes.2014.02.027). See Readme.txt for the supplied dataset notes and additional references.
+**Dataset:** Tüfekci, P. & Kaya, H. (2014). Combined Cycle Power Plant.
+
+**Source:** UCI Machine Learning Repository.
+
+**DOI:** https://doi.org/10.24432/C5002N
+
+**Dataset Licence:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
